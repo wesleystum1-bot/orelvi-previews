@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ORELVI · Websites for local businesses, built before you pay</title>
-<meta name="description" content="Type your business name and ORELVI builds a real website for it in about a minute. Free to see. If you keep it, plans start at $799 a month with hosting and every change included. No contract.">
+<title>ORELVI · Websites for local service businesses</title>
+<meta name="description" content="ORELVI designs websites for local service businesses, with hosting, changes and upkeep in one monthly price. Plans from $799 a month. No build fee, no contract. Mesa, Arizona.">
 <link rel="canonical" href="https://getorelvi.com/">
 <meta property="og:url" content="https://getorelvi.com/">
-<meta property="og:title" content="ORELVI · See your new website before you pay for it">
-<meta property="og:description" content="Type your business name. We build a real website for it in about a minute. Free to see, no card.">
+<meta property="og:title" content="ORELVI · Websites for local service businesses">
+<meta property="og:description" content="Websites designed for your trade, with hosting and every change included. Plans from $799 a month.">
 <meta property="og:image" content="https://getorelvi.com/work/architectural-contractor/shot-desktop.jpg">
 <meta name="theme-color" content="#060607">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none'%3E%3Cg transform='skewY(-24)'%3E%3Crect x='16' y='22' width='22' height='24' rx='3.5' fill='%23222' stroke='%23f4f2ee' stroke-width='3'/%3E%3Crect x='6' y='25' width='15' height='18' rx='3' fill='%23222' stroke='%23f4f2ee' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" href="fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ORELVI","url":"https://getorelvi.com/","email":"hello@getorelvi.com","telephone":"+1-480-294-3605","description":"Websites for local and service businesses, built before you pay, with hosting and changes included.","address":{"@type":"PostalAddress","streetAddress":"3037 E Pearl St","addressLocality":"Mesa","addressRegion":"AZ","postalCode":"85213","addressCountry":"US"},"priceRange":"$799-$2,999 per month"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ORELVI","url":"https://getorelvi.com/","email":"hello@getorelvi.com","telephone":"+1-480-294-3605","description":"Websites for local service businesses, with hosting and changes included.","address":{"@type":"PostalAddress","streetAddress":"3037 E Pearl St","addressLocality":"Mesa","addressRegion":"AZ","postalCode":"85213","addressCountry":"US"},"priceRange":"$799-$2,999 per month"}</script>
 <style>
 @font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(fonts/plex-mono.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -180,6 +180,17 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 .dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
 .dock .btn{width:100%;box-shadow:0 12px 30px rgba(0,0,0,.6)}
 @media (max-width:759px){.dock.on{display:block}}
+.hero .acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:28px}
+.hero .acts .call,.callink{color:var(--ink-2);font-weight:600;text-decoration:none}
+.hero .acts .call:hover,.callink:hover{color:var(--ink)}
+.contact{display:grid;gap:32px;align-items:start}
+@media (min-width:900px){.contact{grid-template-columns:.8fr 1.2fr;gap:56px}}
+.contact .direct{display:grid;gap:14px;font-size:1.05rem}
+.contact .direct a{font-weight:700;text-decoration:none}
+.start{max-width:none;margin-top:0}
+.start textarea{width:100%;min-height:110px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:#0b0b0d;color:var(--ink);font:500 1rem var(--ff);resize:vertical}
+.start textarea:focus{outline:none;border-color:var(--ink)}
+.start .ok{margin-top:10px;color:var(--ok);font-weight:600}
 </style>
 </head>
 <body id="top">
@@ -194,35 +205,23 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
       <a href="#faq">Questions</a>
     </nav>
     <a class="login" href="tel:+14802943605">(480) 294-3605</a>
-    <a class="login" href="login/">Log in</a>
-    <a class="btn primary" href="#start">Get my free website</a>
+    <a class="btn primary" href="#contact">Start your project</a>
   </div>
 </header>
 
 <main id="main">
-<section class="hero" id="book">
+<section class="hero">
   <div class="shell">
     <div>
-      <p class="eyebrow mono"><i aria-hidden="true"></i>Free to see · No card · No call</p>
-      <h1>Your new website, built before you pay a cent.</h1>
-      <p class="lede">Tell us your business name. We build a real website for it while you wait, and you look at it on your own phone. Keep it from $799 a month with hosting and every change included, or walk away.</p>
-
-      <form class="start" id="start" action="signup/" method="GET" novalidate>
-        <div class="fields">
-          <label class="wide">Business name<input name="business" id="s-business" required autocomplete="organization" placeholder="e.g. Desert Peak Plumbing"></label>
-          <label>What you do<input name="trade" id="s-trade" required list="trade-list" placeholder="Plumbing, roofing, salon…"></label>
-          <label>Town or city<input name="town" id="s-town" required autocomplete="address-level2" placeholder="e.g. Mesa, AZ"></label>
-        </div>
-        <datalist id="trade-list"><option value="Accounting"><option value="Auto Detailing"><option value="Barbershop"><option value="Cleaning"><option value="Concrete"><option value="Construction"><option value="Dental"><option value="Electrical"><option value="Fitness"><option value="HVAC"><option value="Hardscape"><option value="Landscaping"><option value="Lawn Care"><option value="Legal"><option value="Painting"><option value="Pest Control"><option value="Photography"><option value="Plumbing"><option value="Pool Service"><option value="Pressure Washing"><option value="Remodeling"><option value="Restaurant"><option value="Roofing"><option value="Salon"><option value="Spa"><option value="Tree Service"><option value="Window Tint"></datalist>
-        <input type="hidden" name="tier" id="s-tier" value="">
-        <input type="text" name="company_url" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-        <button class="btn primary go" type="submit" id="s-go">Get my free website →</button>
-        <p class="err" id="s-err" role="alert" hidden></p>
-        <p class="fine">Next you make a free account and your site opens on screen. About a minute.</p>
-      </form>
-
+      <p class="eyebrow mono"><i aria-hidden="true"></i>Websites for service businesses · Mesa, AZ</p>
+      <h1>A website that looks as good as your work.</h1>
+      <p class="lede">We design sites for local service businesses, built around your trade and your customers. Hosting, changes and upkeep are in one monthly price, so you never chase a web person again.</p>
+      <div class="acts">
+        <a class="btn primary" href="#contact">Start your project</a>
+        <a class="call" href="tel:+14802943605">or call (480) 294-3605</a>
+      </div>
       <ul class="assure">
-        <li>No deposit</li><li>No contract</li><li>Hosting &amp; changes included</li>
+        <li>No build fee</li><li>No contract</li><li>Hosting &amp; changes included</li>
       </ul>
     </div>
 
@@ -237,26 +236,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   </div>
 </section>
 
-<section class="band" id="why">
-  <div class="shell">
-    <div class="head">
-      <p class="mono">What you get</p>
-      <h2>A website that brings in work, and that you never have to touch.</h2>
-    </div>
-    <div class="outcomes">
-      <div class="outcome"><span class="n">01 · More calls</span><b>Built to make people contact you</b><p>A tap-to-call button on every phone screen and a contact form that lands in your inbox. Your services, hours and area are up front, where customers look first.</p></div>
-      <div class="outcome"><span class="n">02 · Easier to find</span><b>Set up so Google can find you</b><p>Clean, fast pages with your business details marked up for search, plus a checklist for getting listed on Google, Apple Maps, Bing, Facebook and Yelp.</p></div>
-      <div class="outcome"><span class="n">03 · Hands off</span><b>Changes without the back and forth</b><p>Need new hours, a price or a photo swapped? Ask in the chat and it&rsquo;s done. Hosting, security and upkeep are part of the plan.</p></div>
-    </div>
-  </div>
-</section>
-
 <section class="band" id="work">
   <div class="shell">
     <div class="head">
       <p class="mono">Examples</p>
       <h2>Designed for your kind of business, not a template with your logo on it.</h2>
-      <p>Tap any of these to open the full page on your phone. Yours would carry your real name, services, hours and photos.</p>
+      <p>Each of these is a full working site for a mock business. Tap one to open it on your phone. Yours carries your real name, services, hours and photos.</p>
     </div>
     <div class="work">
       <a class="card" href="work/trusted-home-service/index.html"><img src="work/trusted-home-service/shot-card.webp" width="720" height="450" alt="Sample heating and air conditioning website" loading="lazy"><div><b>Heating &amp; air</b><span>Also fits plumbing, electrical, pest control</span></div></a>
@@ -266,8 +251,22 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
       <a class="card" href="work/salon-beauty/index.html"><img src="work/salon-beauty/shot-card.webp" width="720" height="450" alt="Sample hair salon website" loading="lazy"><div><b>Salon &amp; spa</b><span>Also fits barbers, nails, skin care</span></div></a>
       <a class="card" href="work/plain-practice/index.html"><img src="work/plain-practice/shot-card.webp" width="720" height="450" alt="Sample accounting practice website" loading="lazy"><div><b>Accounting &amp; legal</b><span>Also fits dental and other practices</span></div></a>
     </div>
-    <p class="note">These are sample designs. The businesses in them are made up so we can show the work without speaking for anyone.</p>
+    <p class="note">The businesses in these examples are made up, so we can show the work without speaking for anyone.</p>
     <p class="more"><a class="textlink" href="work/">See all 14 designs →</a></p>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="shell">
+    <div class="head">
+      <p class="mono">What you get</p>
+      <h2>A website that brings in work, and that you never have to touch.</h2>
+    </div>
+    <div class="outcomes">
+      <div class="outcome"><span class="n">01 · More calls</span><b>Built to make people contact you</b><p>A tap-to-call button on every phone screen and a contact form that lands in your inbox. Your services, hours and area are up front, where customers look first.</p></div>
+      <div class="outcome"><span class="n">02 · Easier to find</span><b>Set up so Google can find you</b><p>Clean, fast pages with your business details marked up for search, plus a checklist for getting listed on Google, Apple Maps, Bing, Facebook and Yelp.</p></div>
+      <div class="outcome"><span class="n">03 · Hands off</span><b>Changes without the back and forth</b><p>Need new hours, a price or a photo swapped? Call, text or email us and it&rsquo;s done. Hosting, security and upkeep are part of the plan.</p></div>
+    </div>
   </div>
 </section>
 
@@ -275,12 +274,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   <div class="shell">
     <div class="head">
       <p class="mono">How it works</p>
-      <h2>See it first. Decide after.</h2>
+      <h2>Three steps, and you&rsquo;re live.</h2>
     </div>
     <ol class="steps">
-      <li><b>Tell us the basics</b><p>Your business name, what you do and your town. That&rsquo;s it. No call, no questionnaire.</p></li>
-      <li><b>See your site</b><p>We build it on the spot and it opens in your free account. Send it to your phone, show your partner, take your time.</p></li>
-      <li><b>Keep it or don&rsquo;t</b><p>Like it? Pick a plan and we put it live on your domain with your real photos. Not for you? You owe nothing.</p></li>
+      <li><b>Tell us about your business</b><p>Use the form below or give us a call. We&rsquo;ll talk through what you do, who your customers are and what you want the site to do.</p></li>
+      <li><b>We design it, you review it</b><p>We build the site around your trade with your real details and photos, and you ask for changes until it&rsquo;s right.</p></li>
+      <li><b>Go live</b><p>We put it on your domain and look after it from then on. Your plan is billed monthly and you can cancel anytime.</p></li>
     </ol>
   </div>
 </section>
@@ -290,7 +289,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
     <div class="head">
       <p class="mono">Pricing</p>
       <h2>One monthly price. Everything included.</h2>
-      <p>Each plan is a starting point, not a box. No build fee, no hosting bill, no charge per change, and you only start paying when you go live.</p>
+      <p>Each plan is a starting point, not a box. No build fee, no hosting bill, no charge per change.</p>
     </div>
     <div class="plans">
       <div class="plan">
@@ -302,7 +301,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
           <li>Your services, hours and area</li>
           <li>Tap-to-call and a form to your inbox</li>
           <li>Live on your own domain</li>
-          <li>Hosting and changes by chat</li>
+          <li>Hosting and changes on request</li>
         </ul>
       </div>
       <div class="plan pick">
@@ -332,8 +331,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
         <p class="ex">Scoped with you on a call</p>
       </div>
     </div>
-    <div class="planact"><a class="btn primary" href="#start">Get my free website →</a><a class="call" href="tel:+14802943605">or call Wesley · (480) 294-3605</a></div>
-    <p class="allplans"><b>Want something in between?</b> Mix and match. Start from any plan and add what you need, and we&rsquo;ll price it with you. Call or text Wesley on <a href="tel:+14802943605">(480) 294-3605</a>.<br><b>Every plan:</b> billed monthly, cancel anytime. Your domain and content are always yours, and after 12 paid months so are the site files.</p>
+    <div class="planact"><a class="btn primary" href="#contact">Start your project</a><a class="call" href="tel:+14802943605">or call (480) 294-3605</a></div>
+    <p class="allplans"><b>Want something in between?</b> Mix and match. Start from any plan and add what you need, and we&rsquo;ll price it with you. Call or text us on <a href="tel:+14802943605">(480) 294-3605</a>.<br><b>Every plan:</b> billed monthly, cancel anytime. Your domain and content are always yours, and after 12 paid months so are the site files.</p>
   </div>
 </section>
 
@@ -342,10 +341,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
     <div>
       <p class="mono" style="margin-bottom:18px">Who you&rsquo;re dealing with</p>
       <blockquote>
-        <p>&ldquo;Paying a stranger a deposit and hoping is a bad way to buy a website. So we flipped it: you see the finished site before you spend anything.&rdquo;</p>
-        <p>&ldquo;We&rsquo;re a small, new studio in Mesa, Arizona. That&rsquo;s exactly why we show you the work first.&rdquo;</p>
+        <p>We&rsquo;re a small studio in Mesa, Arizona that builds websites for service businesses and then looks after them.</p>
+        <p>One monthly price covers the design, the hosting and every change you ask for, so your site never goes stale.</p>
       </blockquote>
-      <p class="sig">Wesley, founder of ORELVI</p>
     </div>
     <dl class="facts">
       <div><dt>Based in</dt><dd>3037 E Pearl St, Mesa, AZ 85213</dd></div>
@@ -366,24 +364,46 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   <div class="shell">
     <div class="head"><p class="mono">Questions</p><h2>Before you start.</h2></div>
     <div class="faq">
-      <details><summary>Is it really free to see?</summary><p>Yes. Making an account and seeing your site costs nothing and we don&rsquo;t ask for a card. You only pay if you choose a plan to put it live.</p></details>
-      <details><summary>What if I already have a website?</summary><p>Even better. You can compare the two side by side. If you switch, we move your domain over and keep anything on the old site that&rsquo;s still accurate.</p></details>
-      <details><summary>Do I need photos?</summary><p>They help but aren&rsquo;t needed to start. Until you send some, the page uses a clearly marked placeholder, never stock photos pretending to be your work.</p></details>
-      <details><summary>How do changes work?</summary><p>Ask in the chat on your account, or email us. Changes are part of your plan, so there&rsquo;s no invoice for swapping hours, prices or photos.</p></details>
+      <details><summary>What happens after I get in touch?</summary><p>We call or email you back to talk through your business and what you need, then confirm your plan and price before any work starts.</p></details>
+      <details><summary>What if I already have a website?</summary><p>That&rsquo;s fine. We keep anything on it that&rsquo;s still accurate, design the new one from scratch and move your domain over when it&rsquo;s ready.</p></details>
+      <details><summary>Do I need photos?</summary><p>They help but aren&rsquo;t needed to start. Until you send some, the page uses a designed placeholder, never stock photos pretending to be your work.</p></details>
+      <details><summary>How do changes work?</summary><p>Call, text or email us. Changes are part of your plan, so there&rsquo;s no invoice for swapping hours, prices or photos.</p></details>
       <details><summary>Is there a contract?</summary><p>No. Plans are billed monthly and you can cancel anytime from your billing page. After 12 paid months the site files are yours to keep if you leave.</p></details>
       <details><summary>Why monthly instead of one price?</summary><p>Because a website needs looking after. The monthly price covers the build, hosting, security, updates and every change you ask for, so there&rsquo;s nothing else to pay for.</p></details>
-      <details><summary>Can I get something the plans don&rsquo;t list?</summary><p>Yes. The plans are a starting point. Custom adds an AI chat assistant programmed to your business, plus any automations you want, which we scope and price with you on a call. Call or text Wesley on <a href="tel:+14802943605">(480) 294-3605</a>.</p></details>
+      <details><summary>Can I get something the plans don&rsquo;t list?</summary><p>Yes. The plans are a starting point. Custom adds an AI chat assistant programmed to your business, plus any automations you want, which we scope and price with you on a call. Call or text us on <a href="tel:+14802943605">(480) 294-3605</a>.</p></details>
       <details><summary>Do you build online stores?</summary><p>No. We build sites for service businesses of every kind, but not shops with carts and checkout.</p></details>
     </div>
   </div>
 </section>
 
-<section class="last">
-  <div class="shell">
-    <h2>See your new website in about a minute.</h2>
-    <p>It&rsquo;s free to look. If it isn&rsquo;t right for you, that&rsquo;s the end of it.</p>
-    <a class="btn primary" href="#start">Get my free website →</a>
-    <p style="margin-top:18px;font-size:.95rem">Rather talk to a person? Call or text Wesley on <a href="tel:+14802943605">(480) 294-3605</a>.</p>
+<section class="band" id="contact">
+  <div class="shell contact" id="book">
+    <div>
+      <p class="mono">Start your project</p>
+      <h2 style="font-size:clamp(1.9rem,4.4vw,3rem);margin-top:10px">Tell us about your business.</h2>
+      <p style="margin-top:14px;color:var(--ink-2)">We&rsquo;ll get back to you to talk it through. Prefer to talk now?</p>
+      <div class="direct" style="margin-top:22px">
+        <a href="tel:+14802943605">Call or text (480) 294-3605</a>
+        <a href="mailto:hello@getorelvi.com">hello@getorelvi.com</a>
+      </div>
+    </div>
+    <form class="start" id="start" novalidate data-endpoint="https://kupitpaodqqwjjuhawvv.supabase.co/functions/v1/orelvi-assistant/book">
+      <div class="fields">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Business name<input name="business" required autocomplete="organization"></label>
+        <label>What you do<input name="trade" required list="trade-list" placeholder="Plumbing, roofing, salon…"></label>
+        <label>Town or city<input name="town" required autocomplete="address-level2" placeholder="e.g. Mesa, AZ"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Phone <span style="font-weight:400;color:var(--ink-3)">optional</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label class="wide">Current website <span style="font-weight:400;color:var(--ink-3)">if you have one</span><input name="current_site" type="url" inputmode="url" placeholder="https://"></label>
+        <label class="wide">What do you need? <span style="font-weight:400;color:var(--ink-3)">optional</span><textarea name="notes" placeholder="A new site, a redesign, a plan you&rsquo;re leaning towards, anything we should know"></textarea></label>
+      </div>
+      <datalist id="trade-list"><option value="Accounting"><option value="Auto Detailing"><option value="Barbershop"><option value="Cleaning"><option value="Concrete"><option value="Construction"><option value="Dental"><option value="Electrical"><option value="Fitness"><option value="HVAC"><option value="Hardscape"><option value="Landscaping"><option value="Lawn Care"><option value="Legal"><option value="Painting"><option value="Pest Control"><option value="Photography"><option value="Plumbing"><option value="Pool Service"><option value="Pressure Washing"><option value="Remodeling"><option value="Restaurant"><option value="Roofing"><option value="Salon"><option value="Spa"><option value="Tree Service"><option value="Window Tint"></datalist>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <button class="btn primary go" type="submit" id="s-go">Send</button>
+      <p class="err" id="s-err" role="alert" hidden></p>
+      <p class="ok" id="s-ok" role="status" hidden></p>
+    </form>
   </div>
 </section>
 </main>
@@ -392,49 +412,45 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   <div class="shell">
     <span>© 2026 ORELVI · 3037 E Pearl St, Mesa, AZ 85213 · <a href="tel:+14802943605">(480) 294-3605</a> · <a href="mailto:hello@getorelvi.com">hello@getorelvi.com</a></span>
     <nav aria-label="Footer">
-      <a href="work/">All designs</a><a href="#pricing">Pricing</a><a href="blog/">Blog</a><a href="tel:+14802943605">Call (480) 294-3605</a><a href="login/">Log in</a>
+      <a href="work/">All designs</a><a href="#pricing">Pricing</a><a href="blog/">Blog</a><a href="tel:+14802943605">Call (480) 294-3605</a>
     </nav>
   </div>
 </footer>
 
-<div class="dock" id="dock"><a class="btn primary" href="#start">Get my free website →</a></div>
+<div class="dock" id="dock"><a class="btn primary" href="#contact">Start your project</a></div>
 
 <script>
 (function(){
-  var f = document.getElementById('start'), err = document.getElementById('s-err'), go = document.getElementById('s-go'), tier = document.getElementById('s-tier');
-  function get(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }
-
-  /* plan buttons pick the plan and bring you to the form */
-  document.querySelectorAll('[data-tier]').forEach(function(a){
-    a.addEventListener('click', function(){ tier.value = a.getAttribute('data-tier'); setTimeout(function(){ document.getElementById('s-business').focus({ preventScroll: true }); }, 450); });
-  });
-  document.querySelectorAll('a[href="#start"]:not([data-tier])').forEach(function(a){
-    a.addEventListener('click', function(){ setTimeout(function(){ document.getElementById('s-business').focus({ preventScroll: true }); }, 450); });
-  });
-
+  var f = document.getElementById('start'), err = document.getElementById('s-err'), ok = document.getElementById('s-ok'), go = document.getElementById('s-go');
+  var endpoint = f.getAttribute('data-endpoint');
   f.addEventListener('submit', function(e){
     e.preventDefault();
-    if (f.company_url.value) return;
-    var bad = null, d = { fresh: 1 };
-    ['business','trade','town'].forEach(function(k){
-      var el = f.elements[k], v = el.value.trim(); d[k] = v;
-      el.setAttribute('aria-invalid', v ? 'false' : 'true'); if (!v && !bad) bad = el;
+    if (f._gotcha.value) return;
+    var bad = null, d = {};
+    new FormData(f).forEach(function(v, k){ if (k.charAt(0) !== '_') d[k] = String(v).trim(); });
+    f.querySelectorAll('[required]').forEach(function(el){
+      var good = el.value.trim() && (el.type !== 'email' || /.+@.+\..+/.test(el.value));
+      el.setAttribute('aria-invalid', good ? 'false' : 'true'); if (!good && !bad) bad = el;
     });
-    if (bad) { err.hidden = false; err.textContent = 'Fill in all three so we can build it.'; bad.focus(); return; }
-    err.hidden = true;
-    if (tier.value) d.tier = tier.value;
-    go.disabled = true; go.textContent = 'One moment…';
-    /* signup/ and account/ both read this draft; the link carries it too in case storage is blocked */
-    try { localStorage.setItem('orelvi-proof-draft', JSON.stringify(d)); } catch (x) {}
-    if (get('orelvi-session')) { location.href = 'account/'; return; }
-    var q = new URLSearchParams({ business: d.business, trade: d.trade, town: d.town });
-    location.href = 'signup/?' + q.toString();
+    if (bad) { err.hidden = false; err.textContent = 'A few details are missing.'; bad.focus(); return; }
+    err.hidden = true; go.disabled = true; go.textContent = 'Sending…';
+    fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok || !j.ok) throw new Error(j.message || 'HTTP ' + r.status); }); })
+      .then(function(){
+        f.querySelectorAll('input,textarea,button').forEach(function(el){ el.disabled = true; });
+        go.textContent = 'Sent';
+        ok.hidden = false; ok.textContent = 'Thanks, ' + d.name.split(' ')[0] + '. We have your details and will be in touch about ' + d.business + '.';
+      })
+      .catch(function(x){
+        go.disabled = false; go.textContent = 'Send';
+        err.hidden = false; err.textContent = (x && x.message && !/^HTTP/.test(x.message) ? x.message + ' ' : '') + 'If it keeps failing, call or text (480) 294-3605.';
+      });
   });
-
-  /* header line once scrolled; phone dock once the form is off screen */
-  var hdr = document.getElementById('hdr'), dock = document.getElementById('dock');
+  var hdr = document.getElementById('hdr'), dock = document.getElementById('dock'), hero = document.querySelector('.hero .acts'), contact = document.getElementById('contact');
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function(es){ es.forEach(function(e){ dock.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0); }); }).observe(f);
+    var heroOut = false, contactIn = false, upd = function(){ dock.classList.toggle('on', heroOut && !contactIn); };
+    new IntersectionObserver(function(es){ es.forEach(function(e){ heroOut = !e.isIntersecting && e.boundingClientRect.top < 0; upd(); }); }).observe(hero);
+    new IntersectionObserver(function(es){ es.forEach(function(e){ contactIn = e.isIntersecting; upd(); }); }).observe(contact);
   }
   addEventListener('scroll', function(){ hdr.classList.toggle('stuck', scrollY > 8); }, { passive: true });
 })();
