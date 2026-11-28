@@ -138,8 +138,10 @@ p{margin:0}
 .plan ul{list-style:none;padding:0;margin:16px 0 24px;display:grid;gap:9px;font-size:.96rem;color:var(--ink-2)}
 .plan li{padding-left:24px;position:relative}
 .plan li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
-.plan .btn{margin-top:auto;width:100%}
-.plan .ex{margin-top:12px;text-align:center;font-size:.88rem;color:var(--ink-3)}
+.plan .ex{margin-top:auto;font-size:.88rem;color:var(--amber)}
+.planact{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:28px}
+.planact .call,.textlink{color:var(--ink-2);font-weight:600}
+.planact .call:hover,.textlink:hover{color:var(--ink)}
 .allplans{margin-top:22px;padding:18px 22px;border-radius:16px;background:var(--glass);border:1px solid var(--line);color:var(--ink-2);font-size:.98rem}
 .allplans b{color:var(--ink)}
 
@@ -188,13 +190,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
     <a class="logo" href="./" aria-label="ORELVI home">ORELVI</a>
     <nav aria-label="Main">
       <a href="#work">Examples</a>
-      <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">Questions</a>
     </nav>
     <a class="login" href="tel:+14802943605">(480) 294-3605</a>
     <a class="login" href="login/">Log in</a>
-    <a class="btn primary" href="#start">Get my free site</a>
+    <a class="btn primary" href="#start">Get my free website</a>
   </div>
 </header>
 
@@ -215,7 +216,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
         <datalist id="trade-list"><option value="Accounting"><option value="Auto Detailing"><option value="Barbershop"><option value="Cleaning"><option value="Concrete"><option value="Construction"><option value="Dental"><option value="Electrical"><option value="Fitness"><option value="HVAC"><option value="Hardscape"><option value="Landscaping"><option value="Lawn Care"><option value="Legal"><option value="Painting"><option value="Pest Control"><option value="Photography"><option value="Plumbing"><option value="Pool Service"><option value="Pressure Washing"><option value="Remodeling"><option value="Restaurant"><option value="Roofing"><option value="Salon"><option value="Spa"><option value="Tree Service"><option value="Window Tint"></datalist>
         <input type="hidden" name="tier" id="s-tier" value="">
         <input type="text" name="company_url" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-        <button class="btn primary go" type="submit" id="s-go">Build my free website →</button>
+        <button class="btn primary go" type="submit" id="s-go">Get my free website →</button>
         <p class="err" id="s-err" role="alert" hidden></p>
         <p class="fine">Next you make a free account and your site opens on screen. About a minute.</p>
       </form>
@@ -266,7 +267,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
       <a class="card" href="work/plain-practice/index.html"><img src="work/plain-practice/shot-card.webp" width="720" height="450" alt="Sample accounting practice website" loading="lazy"><div><b>Accounting &amp; legal</b><span>Also fits dental and other practices</span></div></a>
     </div>
     <p class="note">These are sample designs. The businesses in them are made up so we can show the work without speaking for anyone.</p>
-    <p class="more"><a class="btn" href="work/">See all 14 designs</a></p>
+    <p class="more"><a class="textlink" href="work/">See all 14 designs →</a></p>
   </div>
 </section>
 
@@ -303,8 +304,6 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
           <li>Live on your own domain</li>
           <li>Hosting and changes by chat</li>
         </ul>
-        <a class="btn primary" href="#start" data-tier="Launch">Start with Launch</a>
-        <a class="ex" href="work/barber-grooming/index.html">See a Launch example</a>
       </div>
       <div class="plan pick">
         <span class="badge">Recommended</span>
@@ -318,8 +317,6 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
           <li>Priority changes, monthly refresh</li>
           <li>Everything in Launch</li>
         </ul>
-        <a class="btn primary" href="#start" data-tier="Signature">Start with Signature</a>
-        <a class="ex" href="tiers/signature/">See a Signature example</a>
       </div>
       <div class="plan">
         <h3>Custom</h3>
@@ -332,10 +329,10 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
           <li>A price set by what you choose</li>
           <li>Everything in Signature</li>
         </ul>
-        <a class="btn" href="tel:+14802943605">Call Wesley · (480) 294-3605</a>
-        <a class="ex" href="tiers/custom/">See a Custom example</a>
+        <p class="ex">Scoped with you on a call</p>
       </div>
     </div>
+    <div class="planact"><a class="btn primary" href="#start">Get my free website →</a><a class="call" href="tel:+14802943605">or call Wesley · (480) 294-3605</a></div>
     <p class="allplans"><b>Want something in between?</b> Mix and match. Start from any plan and add what you need, and we&rsquo;ll price it with you. Call or text Wesley on <a href="tel:+14802943605">(480) 294-3605</a>.<br><b>Every plan:</b> billed monthly, cancel anytime. Your domain and content are always yours, and after 12 paid months so are the site files.</p>
   </div>
 </section>
@@ -385,7 +382,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   <div class="shell">
     <h2>See your new website in about a minute.</h2>
     <p>It&rsquo;s free to look. If it isn&rsquo;t right for you, that&rsquo;s the end of it.</p>
-    <a class="btn primary" href="#start">Build my free website →</a>
+    <a class="btn primary" href="#start">Get my free website →</a>
     <p style="margin-top:18px;font-size:.95rem">Rather talk to a person? Call or text Wesley on <a href="tel:+14802943605">(480) 294-3605</a>.</p>
   </div>
 </section>
@@ -400,7 +397,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   </div>
 </footer>
 
-<div class="dock" id="dock"><a class="btn primary" href="#start">Build my free website →</a></div>
+<div class="dock" id="dock"><a class="btn primary" href="#start">Get my free website →</a></div>
 
 <script>
 (function(){
