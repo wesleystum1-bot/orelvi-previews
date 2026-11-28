@@ -191,6 +191,26 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 .start textarea{width:100%;min-height:110px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:#0b0b0d;color:var(--ink);font:500 1rem var(--ff);resize:vertical}
 .start textarea:focus{outline:none;border-color:var(--ink)}
 .start .ok{margin-top:10px;color:var(--ok);font-weight:600}
+.ty{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow-y:auto;background:radial-gradient(120% 80% at 50% 0%,#17150f 0%,var(--paper) 60%);padding:calc(env(safe-area-inset-top,0px) + 32px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 32px) max(16px,env(safe-area-inset-left,0px));opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s}
+.ty.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+.ty-in{width:100%;max-width:560px;text-align:center;transform:translateY(24px) scale(.98);transition:transform .6s cubic-bezier(.2,.8,.2,1) .08s}
+.ty.on .ty-in{transform:none}
+.ty-mark{width:64px;height:64px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:rgba(159,216,184,.12);box-shadow:0 0 0 8px rgba(159,216,184,.06)}
+.ty-mark svg{width:30px;height:30px}
+.ty-mark path{stroke:var(--ok);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .6s ease .45s}
+.ty.on .ty-mark path{stroke-dashoffset:0}
+.ty h2{margin:10px auto 0;max-width:16ch;text-wrap:balance;font-size:clamp(2.2rem,6vw,3.4rem);outline:none}
+@media (max-width:520px){.ty-acts{flex-direction:column}.ty-acts .btn{width:100%}}
+.ty .lede{margin:16px auto 0;color:var(--ink-2)}
+.ty-sum{margin:26px auto 0;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--glass);text-align:left;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:.95rem}
+.ty-sum dt{color:var(--ink-3)}
+.ty-sum dd{margin:0;color:var(--ink);min-width:0;overflow-wrap:anywhere}
+.ty-acts{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.ty-acts .btn{width:auto;box-shadow:none}
+.ty-call{margin-top:20px;font-size:.92rem;color:var(--ink-3)}
+.ty-call a{color:var(--ink-2)}
+body.ty-lock{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.ty,.ty-in,.ty-mark path{transition:none!important}.ty-in{transform:none}.ty-mark path{stroke-dashoffset:0}}
 </style>
 </head>
 <body id="top">
@@ -394,9 +414,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
         <label>What you do<input name="trade" required list="trade-list" placeholder="Plumbing, roofing, salon…"></label>
         <label>Town or city<input name="town" required autocomplete="address-level2" placeholder="e.g. Mesa, AZ"></label>
         <label>Email<input name="email" type="email" required autocomplete="email"></label>
-        <label>Phone <span style="font-weight:400;color:var(--ink-3)">optional</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
         <label class="wide">Current website <span style="font-weight:400;color:var(--ink-3)">if you have one</span><input name="current_site" type="url" inputmode="url" placeholder="https://"></label>
-        <label class="wide">What do you need? <span style="font-weight:400;color:var(--ink-3)">optional</span><textarea name="notes" placeholder="A new site, a redesign, a plan you&rsquo;re leaning towards, anything we should know"></textarea></label>
+        <label class="wide">What do you need?<textarea name="notes" required placeholder="A new site, a redesign, a plan you&rsquo;re leaning towards, anything we should know"></textarea></label>
       </div>
       <datalist id="trade-list"><option value="Accounting"><option value="Auto Detailing"><option value="Barbershop"><option value="Cleaning"><option value="Concrete"><option value="Construction"><option value="Dental"><option value="Electrical"><option value="Fitness"><option value="HVAC"><option value="Hardscape"><option value="Landscaping"><option value="Lawn Care"><option value="Legal"><option value="Painting"><option value="Pest Control"><option value="Photography"><option value="Plumbing"><option value="Pool Service"><option value="Pressure Washing"><option value="Remodeling"><option value="Restaurant"><option value="Roofing"><option value="Salon"><option value="Spa"><option value="Tree Service"><option value="Window Tint"></datalist>
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
@@ -416,6 +436,21 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
     </nav>
   </div>
 </footer>
+
+<section class="ty" id="thanks" role="dialog" aria-modal="true" aria-labelledby="ty-h" hidden>
+  <div class="ty-in">
+    <div class="ty-mark" aria-hidden="true"><svg viewBox="0 0 30 30"><path d="M7 15.5l5.5 5.5L23.5 9"/></svg></div>
+    <p class="eyebrow mono" style="justify-content:center;margin-bottom:0"><i></i>Request received</p>
+    <h2 id="ty-h" tabindex="-1">Thanks for reaching out.</h2>
+    <p class="lede" id="ty-lede">We have your details and will be in touch.</p>
+    <dl class="ty-sum" id="ty-sum"></dl>
+    <div class="ty-acts">
+      <a class="btn primary" href="work/">See more demo sites</a>
+      <button class="btn" type="button" id="ty-edit">Edit my submission</button>
+    </div>
+    <p class="ty-call">Rather talk now? Call or text <a href="tel:+14802943605">(480) 294-3605</a></p>
+  </div>
+</section>
 
 <div class="dock" id="dock"><a class="btn primary" href="#contact">Start your project</a></div>
 
@@ -444,16 +479,30 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
     /* either copy landing is enough to tell the visitor it went through */
     Promise.all([mail.then(function(){ return 1; }, function(){ return 0; }), row.then(function(){ return 1; }, function(x){ rowErr = x; return 0; })])
       .then(function(got){ if (!got[0] && !got[1]) throw rowErr || new Error('HTTP 0'); })
-      .then(function(){
-        f.querySelectorAll('input,textarea,button').forEach(function(el){ el.disabled = true; });
-        go.textContent = 'Sent';
-        ok.hidden = false; ok.textContent = 'Thanks, ' + d.name.split(' ')[0] + '. We have your details and will be in touch about ' + d.business + '.';
-      })
+      .then(function(){ go.disabled = false; go.textContent = 'Update my details'; showThanks(d); })
       .catch(function(x){
         go.disabled = false; go.textContent = 'Send';
         err.hidden = false; err.textContent = (x && x.message && !/^HTTP/.test(x.message) ? x.message + ' ' : '') + 'If it keeps failing, call or text (480) 294-3605.';
       });
   });
+  var ty = document.getElementById('thanks'), tyH = document.getElementById('ty-h');
+  function showThanks(d){
+    tyH.textContent = 'Thanks, ' + d.name.split(' ')[0] + '.';
+    document.getElementById('ty-lede').textContent = 'We have your details and will be in touch about ' + d.business + '.';
+    var rows = [['Business', d.business], ['What you do', d.trade], ['Town', d.town], ['Email', d.email], ['Phone', d.phone], ['Website', d.current_site], ['What you need', d.notes]];
+    var sum = document.getElementById('ty-sum'); sum.textContent = '';
+    rows.forEach(function(r){ if (!r[1]) return; var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = r[0]; dd.textContent = r[1]; sum.appendChild(dt); sum.appendChild(dd); });
+    ty.hidden = false; document.body.classList.add('ty-lock'); ok.hidden = true;
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ ty.classList.add('on'); tyH.focus({ preventScroll: true }); }); });
+  }
+  function hideThanks(){
+    ty.classList.remove('on'); document.body.classList.remove('ty-lock');
+    setTimeout(function(){ ty.hidden = true; }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450);
+    contact.scrollIntoView({ block: 'start' });
+    var first = f.querySelector('input[name=name]'); if (first) first.focus({ preventScroll: true });
+  }
+  document.getElementById('ty-edit').addEventListener('click', hideThanks);
+  addEventListener('keydown', function(e){ if (e.key === 'Escape' && ty.classList.contains('on')) hideThanks(); });
   var hdr = document.getElementById('hdr'), dock = document.getElementById('dock'), hero = document.querySelector('.hero .acts'), contact = document.getElementById('contact');
   if ('IntersectionObserver' in window) {
     var heroOut = false, contactIn = false, upd = function(){ dock.classList.toggle('on', heroOut && !contactIn); };
