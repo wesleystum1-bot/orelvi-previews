@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All 14 designs · ORELVI</title>
+<meta name="description" content="Fourteen website designs ORELVI builds on, each made for a kind of business. Tap one to open the full page.">
+<link rel="canonical" href="https://getorelvi.com/work/">
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/plex-mono.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#060607;--raise:#0f0f11;--ink:#f4f2ee;--ink-2:#c9c4bb;--ink-3:#9a958d;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.045);
+  --amber:#f2cf98;--ok:#9fd8b8;--bad:#f0a48f;--ff:"Schibsted Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--ff);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0;font-weight:800;text-wrap:balance}
+p{margin:0}
+.shell{max-width:1160px;margin:0 auto;padding:0 16px}
+@media (min-width:760px){.shell{padding:0 32px}}
+.mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.amber{color:var(--amber)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font:700 1rem/1 var(--ff);text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--ink);color:#111;border-color:var(--ink)}
+.btn.primary:hover{background:#fff}
+.btn:not(.primary):hover{background:var(--glass)}
+.btn[disabled]{opacity:.6;cursor:progress}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(6,6,7,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.stuck{border-color:var(--line)}
+.top .shell{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:800;letter-spacing:.34em;font-size:.95rem;text-decoration:none;margin-right:auto}
+.top nav{display:none;gap:24px;font-size:.95rem;color:var(--ink-2)}
+.top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
+.top .login{display:none;font-size:.95rem;color:var(--ink-2);text-decoration:none}
+.top .btn{min-height:40px;padding:0 16px;font-size:.92rem}
+@media (min-width:860px){.top nav,.top .login{display:flex}}
+
+/* hero */
+.hero{padding:40px 0 56px;background:radial-gradient(56rem 30rem at 85% -10%,rgba(242,190,120,.13),transparent 60%)}
+.hero .shell{display:grid;gap:40px;align-items:center}
+@media (min-width:980px){.hero{padding:56px 0 88px}.hero .shell{grid-template-columns:1.05fr .95fr;gap:56px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(159,216,184,.15)}
+.hero h1{font-size:clamp(2.2rem,5.6vw,3.6rem)}
+.hero .lede{margin-top:18px;font-size:1.13rem;color:var(--ink-2);max-width:34rem}
+.start{margin-top:28px;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--glass);max-width:36rem}
+.start .fields{display:grid;gap:10px}
+@media (min-width:560px){.start .fields{grid-template-columns:1fr 1fr}.start .fields .wide{grid-column:1/-1}}
+.start label{display:grid;gap:5px;font-size:.84rem;font-weight:600;color:var(--ink-2)}
+.start input{width:100%;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:#0b0b0d;color:var(--ink);font:500 1rem var(--ff)}
+.start input::placeholder{color:#6f6b65}
+.start input:focus{outline:none;border-color:var(--ink)}
+.start input[aria-invalid=true]{border-color:var(--bad)}
+.start .go{margin-top:12px;width:100%;min-height:54px;font-size:1.05rem}
+.start .fine{margin-top:10px;font-size:.86rem;color:var(--ink-3);text-align:center}
+.start .err{margin-top:8px;color:var(--bad);font-size:.9rem}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;opacity:0}
+.assure{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:.92rem;color:var(--ink-2);list-style:none;padding:0}
+.assure li::before{content:"✓";color:var(--ok);margin-right:7px;font-weight:700}
+
+/* hero visual */
+.stage{position:relative;max-width:620px;margin:0 auto;width:100%}
+.browser{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#111;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.browser .bar{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#17171a;border-bottom:1px solid var(--line)}
+.browser .bar i{width:9px;height:9px;border-radius:50%;background:#3a3a3e}
+.browser .bar span{margin-left:10px;font:500 .72rem var(--mono);color:var(--ink-3);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.browser img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.phone{position:absolute;right:-8px;bottom:-36px;width:30%;max-width:170px;border-radius:22px;overflow:hidden;border:5px solid #1c1c1f;background:#111;box-shadow:0 30px 60px -20px rgba(0,0,0,.9)}
+.phone img{aspect-ratio:390/844;object-fit:cover;object-position:top}
+.stage .tag{position:absolute;left:12px;bottom:12px;padding:6px 10px;border-radius:999px;background:rgba(6,6,7,.8);border:1px solid var(--line);font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+@media (max-width:979px){.stage{margin-bottom:28px}}
+
+/* sections */
+.band{padding:72px 0;border-top:1px solid var(--line)}
+@media (min-width:980px){.band{padding:104px 0}}
+.head{max-width:44rem;margin-bottom:40px}
+.head h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-top:10px}
+.head p{margin-top:14px;color:var(--ink-2);font-size:1.08rem}
+
+/* outcomes */
+.outcomes{display:grid;gap:16px}
+@media (min-width:760px){.outcomes{grid-template-columns:repeat(3,1fr)}}
+.outcome{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--raise)}
+.outcome b{display:block;font-size:1.2rem;margin-bottom:8px}
+.outcome p{color:var(--ink-2);font-size:.98rem}
+.outcome .n{font:500 .72rem var(--mono);color:var(--amber);letter-spacing:.12em;margin-bottom:14px;display:block}
+
+/* work */
+.work{display:grid;gap:18px}
+@media (min-width:640px){.work{grid-template-columns:1fr 1fr}}
+@media (min-width:1040px){.work{grid-template-columns:repeat(3,1fr)}}
+.card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--raise);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.3)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;border-bottom:1px solid var(--line)}
+.card div{padding:14px 16px 16px}
+.card b{display:block;font-size:1rem}
+.card span{font-size:.88rem;color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.note{margin-top:20px;font-size:.88rem;color:var(--ink-3);max-width:46rem}
+.more{margin-top:24px}
+
+/* steps */
+.steps{display:grid;gap:16px;counter-reset:s;list-style:none;padding:0;margin:0}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{padding:26px;border-radius:18px;border:1px solid var(--line);counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#111;font-weight:800;margin-bottom:16px}
+.steps b{display:block;font-size:1.15rem;margin-bottom:6px}
+.steps p{color:var(--ink-2);font-size:.98rem}
+
+/* pricing */
+.plans{display:grid;gap:16px}
+@media (min-width:900px){.plans{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+.plan{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--raise)}
+.plan.pick{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber) inset}
+.plan .badge{align-self:flex-start;margin-bottom:12px;padding:4px 10px;border-radius:999px;background:rgba(242,207,152,.14);color:var(--amber);font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.plan h3{font-size:1.3rem}
+.plan .who{color:var(--ink-2);font-size:.95rem;margin-top:6px}
+.plan .price{margin:18px 0 4px;font-size:2.5rem;font-weight:800;letter-spacing:-.03em}
+.plan .price small{font-size:1rem;font-weight:600;color:var(--ink-3);letter-spacing:0}
+.plan ul{list-style:none;padding:0;margin:16px 0 24px;display:grid;gap:9px;font-size:.96rem;color:var(--ink-2)}
+.plan li{padding-left:24px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.plan .btn{margin-top:auto;width:100%}
+.plan .ex{margin-top:12px;text-align:center;font-size:.88rem;color:var(--ink-3)}
+.allplans{margin-top:22px;padding:18px 22px;border-radius:16px;background:var(--glass);border:1px solid var(--line);color:var(--ink-2);font-size:.98rem}
+.allplans b{color:var(--ink)}
+
+/* founder */
+.founder{display:grid;gap:28px;align-items:start}
+@media (min-width:900px){.founder{grid-template-columns:1.2fr .8fr;gap:56px}}
+.founder blockquote{margin:0;font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.45;font-weight:500;letter-spacing:-.01em}
+.founder blockquote p+p{margin-top:16px}
+.founder .sig{margin-top:22px;color:var(--ink-2);font-size:.98rem}
+.facts{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px;font-size:.96rem}
+.facts div{display:grid;gap:2px}
+.facts dt{font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.facts dd{margin:0}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:8px;color:var(--ink-2);font-size:.95rem}
+.rules li::before{content:"×";color:var(--bad);margin-right:8px;font-weight:700}
+
+/* faq */
+.faq{max-width:46rem;display:grid;gap:10px}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:0 20px;background:var(--raise)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 28px 18px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.4rem;color:var(--ink-3)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 18px;color:var(--ink-2)}
+
+/* last */
+.last{padding:80px 0 96px;text-align:center;border-top:1px solid var(--line);background:radial-gradient(40rem 20rem at 50% 120%,rgba(242,190,120,.12),transparent 70%)}
+.last h2{font-size:clamp(2rem,5vw,3.2rem);max-width:20ch;margin:0 auto}
+.last p{margin:16px auto 28px;color:var(--ink-2);max-width:32rem}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:.9rem;color:var(--ink-3)}
+footer .shell{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+/* phone dock */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.dock .btn{width:100%;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+@media (max-width:759px){.dock.on{display:block}}
+</style>
+</head>
+<body>
+<header class="top"><div class="shell"><a class="logo" href="../">ORELVI</a><a class="login" href="../login/">Log in</a><a class="btn primary" href="../#contact">Start your project</a></div></header>
+<main class="band" style="border:0;padding-top:48px"><div class="shell">
+<div class="head"><p class="mono">All designs</p><h1 style="font-size:clamp(2rem,5vw,3.2rem);margin-top:10px">14 designs, each made for a kind of business.</h1><p>Tap one to open the full page. We pick the one that fits your trade and fill it with your real details.</p></div>
+<div class="work">
+<a class="card" href="trusted-home-service/index.html"><img src="trusted-home-service/shot-card.webp" width="720" height="450" alt="Sample heating &amp; air website" loading="lazy"><div><b>Heating &amp; air</b><span>HVAC, plumbing, electrical, pest control, cleaning</span></div></a>
+<a class="card" href="architectural-contractor/index.html"><img src="architectural-contractor/shot-card.webp" width="720" height="450" alt="Sample roofing &amp; exteriors website" loading="lazy"><div><b>Roofing &amp; exteriors</b><span>Roofing, remodeling, construction, concrete</span></div></a>
+<a class="card" href="site-survey/index.html"><img src="site-survey/shot-card.webp" width="720" height="450" alt="Sample hardscape &amp; stonework website" loading="lazy"><div><b>Hardscape &amp; stonework</b><span>Patios, walls, concrete, hardscape</span></div></a>
+<a class="card" href="landscape-outdoor/index.html"><img src="landscape-outdoor/shot-card.webp" width="720" height="450" alt="Sample landscaping website" loading="lazy"><div><b>Landscaping</b><span>Landscaping, lawn care, tree service</span></div></a>
+<a class="card" href="high-energy-local/index.html"><img src="high-energy-local/shot-card.webp" width="720" height="450" alt="Sample exterior cleaning website" loading="lazy"><div><b>Exterior cleaning</b><span>Pressure washing, windows, junk removal</span></div></a>
+<a class="card" href="premium-automotive/index.html"><img src="premium-automotive/shot-card.webp" width="720" height="450" alt="Sample auto detailing website" loading="lazy"><div><b>Auto detailing</b><span>Detailing, ceramic coating, paint correction</span></div></a>
+<a class="card" href="technical-workshop/index.html"><img src="technical-workshop/shot-card.webp" width="720" height="450" alt="Sample window tint &amp; wraps website" loading="lazy"><div><b>Window tint &amp; wraps</b><span>Tint, wraps, performance shops</span></div></a>
+<a class="card" href="salon-beauty/index.html"><img src="salon-beauty/shot-card.webp" width="720" height="450" alt="Sample hair studio website" loading="lazy"><div><b>Hair studio</b><span>Salons, spas, nails, skin care</span></div></a>
+<a class="card" href="barber-grooming/index.html"><img src="barber-grooming/shot-card.webp" width="720" height="450" alt="Sample barbershop website" loading="lazy"><div><b>Barbershop</b><span>Barbers, grooming, fitness</span></div></a>
+<a class="card" href="hospitality-table/index.html"><img src="hospitality-table/shot-card.webp" width="720" height="450" alt="Sample restaurant website" loading="lazy"><div><b>Restaurant</b><span>Restaurants, cafés, bars</span></div></a>
+<a class="card" href="plain-practice/index.html"><img src="plain-practice/shot-card.webp" width="720" height="450" alt="Sample accounting website" loading="lazy"><div><b>Accounting</b><span>Tax, bookkeeping, small practices</span></div></a>
+<a class="card" href="classic-premium/index.html"><img src="classic-premium/shot-card.webp" width="720" height="450" alt="Sample law firm website" loading="lazy"><div><b>Law firm</b><span>Legal and professional services</span></div></a>
+<a class="card" href="luxury-minimal/index.html"><img src="luxury-minimal/shot-card.webp" width="720" height="450" alt="Sample dental website" loading="lazy"><div><b>Dental</b><span>Dental, medical, wellness</span></div></a>
+<a class="card" href="creative-portfolio/index.html"><img src="creative-portfolio/shot-card.webp" width="720" height="450" alt="Sample photography studio website" loading="lazy"><div><b>Photography studio</b><span>Photography, design, architecture</span></div></a>
+</div>
+<p class="note">These are sample designs. The businesses in them are made up so we can show the work without speaking for anyone.</p>
+<p class="more"><a class="btn primary" href="../#contact">Start your project</a></p>
+</div></main>
+<footer><div class="shell"><span>© 2026 ORELVI · Mesa, AZ · <a href="mailto:hello@getorelvi.com">hello@getorelvi.com</a></span></div></footer>
+</body></html>

@@ -3,166 +3,183 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Book a sales call · ORELVI</title>
-<meta name="description" content="Talk to ORELVI's AI sales agent. It builds your free site while you're on the phone.">
+<title>Talk to us · ORELVI</title>
+<meta name="description" content="Call or text ORELVI on (480) 294-3605.">
+<link rel="canonical" href="https://getorelvi.com/call/">
 <style>
 @font-face{font-family:"Schibsted Grotesk";src:url(../fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(../fonts/plex-mono.woff2) format("woff2");font-weight:500;font-display:swap}
-:root{--paper:#060607;--ink:#f4f2ee;--ink-2:#c3beb5;--ink-3:#97928a;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.045);
-  --amber:#f2cf98;--ok:#9fd8b8;--bad:#f0a48f;--ff:"Schibsted Grotesk",ui-sans-serif,system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+:root{--paper:#060607;--raise:#0f0f11;--ink:#f4f2ee;--ink-2:#c9c4bb;--ink-3:#9a958d;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.045);
+  --amber:#f2cf98;--ok:#9fd8b8;--bad:#f0a48f;--ff:"Schibsted Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--ff);-webkit-font-smoothing:antialiased;
-  background-image:radial-gradient(60rem 30rem at 85% -10%,rgba(242,190,120,.12),transparent 60%),radial-gradient(50rem 30rem at -10% 10%,rgba(255,255,255,.06),transparent 60%)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--ff);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.shell{max-width:1120px;margin:0 auto;padding:0 16px}
-@media (min-width:700px){.shell{padding:0 32px}}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
-.mark{font:800 20px/1 var(--ff);letter-spacing:.18em;text-decoration:none}
-.k{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0}
-h1{font:800 clamp(34px,6vw,60px)/1.02 var(--ff);letter-spacing:-.025em;margin:28px 0 14px;text-wrap:balance}
-h2{font:800 clamp(24px,3.4vw,34px)/1.1 var(--ff);letter-spacing:-.02em;margin:0 0 16px}
-.lede{font-size:clamp(17px,2vw,20px);color:var(--ink-2);max-width:36rem;margin:0 0 10px}
-.back{display:inline-flex;align-items:center;min-height:44px;color:var(--ink-2)}
-.tiers{display:grid;gap:16px;margin:28px 0 8px}
-@media (min-width:900px){.tiers{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.tier{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--glass);
-  box-shadow:0 1px 0 rgba(255,255,255,.1) inset,0 28px 70px -30px rgba(0,0,0,.9)}
-.tier.pick{border-color:rgba(242,207,152,.6)}
-.tier h3{margin:0;font:800 22px/1.2 var(--ff)}
-.price{font:800 40px/1 var(--ff);letter-spacing:-.02em;margin:0}
-.price small{font-size:15px;font-weight:600;color:var(--ink-3);letter-spacing:0}
-.for{margin:0;color:var(--ink-2)}
-.tier ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px;line-height:1.5;color:var(--ink-2)}
-.tier li{padding-left:22px;position:relative}
-.tier li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:6px;border-left:2px solid var(--amber);border-bottom:2px solid var(--amber);transform:rotate(-45deg)}
-.tier li b{color:var(--ink);font-weight:700}
-.tier .go{margin-top:auto;display:grid;gap:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:999px;font:700 16px/1.2 var(--ff);
-  text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-align:center}
-.btn.main{background:var(--ink);color:#0b0b0c}
-.btn:hover{filter:brightness(1.08)}
-.btn[disabled]{opacity:.6;cursor:default}
-.fine{margin:0;font-size:13px;color:var(--ink-3);line-height:1.45}
-.band{margin:44px 0;padding:28px 24px;border:1px solid var(--line);border-radius:18px;background:var(--glass)}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px;counter-reset:s}
-@media (min-width:800px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.steps li{counter-increment:s;display:grid;gap:4px;align-content:start}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);font:700 15px/1 var(--ff);margin-bottom:6px}
-.steps li.done::before{content:"✓";background:var(--ok);border-color:var(--ok);color:#0b0b0c}
-.steps b{font-size:17px}
-.steps span{color:var(--ink-2);font-size:15px;line-height:1.5}
-form.card{display:grid;gap:14px;max-width:40rem}
-.row2{display:grid;gap:14px}
-@media (min-width:640px){.row2{grid-template-columns:1fr 1fr}}
-label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--ink-2)}
-label .opt{font-weight:500;color:var(--ink-3)}
-input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
-textarea{min-height:96px;resize:vertical}
-input[aria-invalid="true"]{border-color:var(--bad)}
-fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
-legend{font-size:14px;font-weight:600;color:var(--ink-2);margin-bottom:6px;padding:0}
-.choice{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500;color:var(--ink)}
-.choice input{width:20px;height:20px;min-height:0;margin:0;flex:none}
-.msg{margin:0;padding:14px 16px;border-radius:12px;border:1px solid var(--line)}
-.msg.ok{border-color:var(--ok)}
-.msg.bad{border-color:var(--bad);color:var(--bad)}
-.hp{position:absolute;left:-9999px}
-details{border-top:1px solid var(--line);padding:14px 0}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:700;min-height:28px}
-details p{color:var(--ink-2);margin:8px 0 0;max-width:42rem}
-.foot{padding:30px 0 50px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line);margin-top:40px}
-[hidden]{display:none!important}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0;font-weight:800;text-wrap:balance}
+p{margin:0}
+.shell{max-width:1160px;margin:0 auto;padding:0 16px}
+@media (min-width:760px){.shell{padding:0 32px}}
+.mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.amber{color:var(--amber)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font:700 1rem/1 var(--ff);text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--ink);color:#111;border-color:var(--ink)}
+.btn.primary:hover{background:#fff}
+.btn:not(.primary):hover{background:var(--glass)}
+.btn[disabled]{opacity:.6;cursor:progress}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(6,6,7,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.stuck{border-color:var(--line)}
+.top .shell{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:800;letter-spacing:.34em;font-size:.95rem;text-decoration:none;margin-right:auto}
+.top nav{display:none;gap:24px;font-size:.95rem;color:var(--ink-2)}
+.top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
+.top .login{display:none;font-size:.95rem;color:var(--ink-2);text-decoration:none}
+.top .btn{min-height:40px;padding:0 16px;font-size:.92rem}
+@media (min-width:860px){.top nav,.top .login{display:flex}}
+
+/* hero */
+.hero{padding:40px 0 56px;background:radial-gradient(56rem 30rem at 85% -10%,rgba(242,190,120,.13),transparent 60%)}
+.hero .shell{display:grid;gap:40px;align-items:center}
+@media (min-width:980px){.hero{padding:56px 0 88px}.hero .shell{grid-template-columns:1.05fr .95fr;gap:56px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(159,216,184,.15)}
+.hero h1{font-size:clamp(2.2rem,5.6vw,3.6rem)}
+.hero .lede{margin-top:18px;font-size:1.13rem;color:var(--ink-2);max-width:34rem}
+.start{margin-top:28px;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--glass);max-width:36rem}
+.start .fields{display:grid;gap:10px}
+@media (min-width:560px){.start .fields{grid-template-columns:1fr 1fr}.start .fields .wide{grid-column:1/-1}}
+.start label{display:grid;gap:5px;font-size:.84rem;font-weight:600;color:var(--ink-2)}
+.start input{width:100%;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:#0b0b0d;color:var(--ink);font:500 1rem var(--ff)}
+.start input::placeholder{color:#6f6b65}
+.start input:focus{outline:none;border-color:var(--ink)}
+.start input[aria-invalid=true]{border-color:var(--bad)}
+.start .go{margin-top:12px;width:100%;min-height:54px;font-size:1.05rem}
+.start .fine{margin-top:10px;font-size:.86rem;color:var(--ink-3);text-align:center}
+.start .err{margin-top:8px;color:var(--bad);font-size:.9rem}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;opacity:0}
+.assure{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:.92rem;color:var(--ink-2);list-style:none;padding:0}
+.assure li::before{content:"✓";color:var(--ok);margin-right:7px;font-weight:700}
+
+/* hero visual */
+.stage{position:relative;max-width:620px;margin:0 auto;width:100%}
+.browser{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#111;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.browser .bar{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#17171a;border-bottom:1px solid var(--line)}
+.browser .bar i{width:9px;height:9px;border-radius:50%;background:#3a3a3e}
+.browser .bar span{margin-left:10px;font:500 .72rem var(--mono);color:var(--ink-3);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.browser img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.phone{position:absolute;right:-8px;bottom:-36px;width:30%;max-width:170px;border-radius:22px;overflow:hidden;border:5px solid #1c1c1f;background:#111;box-shadow:0 30px 60px -20px rgba(0,0,0,.9)}
+.phone img{aspect-ratio:390/844;object-fit:cover;object-position:top}
+.stage .tag{position:absolute;left:12px;bottom:12px;padding:6px 10px;border-radius:999px;background:rgba(6,6,7,.8);border:1px solid var(--line);font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+@media (max-width:979px){.stage{margin-bottom:28px}}
+
+/* sections */
+.band{padding:72px 0;border-top:1px solid var(--line)}
+@media (min-width:980px){.band{padding:104px 0}}
+.head{max-width:44rem;margin-bottom:40px}
+.head h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-top:10px}
+.head p{margin-top:14px;color:var(--ink-2);font-size:1.08rem}
+
+/* outcomes */
+.outcomes{display:grid;gap:16px}
+@media (min-width:760px){.outcomes{grid-template-columns:repeat(3,1fr)}}
+.outcome{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--raise)}
+.outcome b{display:block;font-size:1.2rem;margin-bottom:8px}
+.outcome p{color:var(--ink-2);font-size:.98rem}
+.outcome .n{font:500 .72rem var(--mono);color:var(--amber);letter-spacing:.12em;margin-bottom:14px;display:block}
+
+/* work */
+.work{display:grid;gap:18px}
+@media (min-width:640px){.work{grid-template-columns:1fr 1fr}}
+@media (min-width:1040px){.work{grid-template-columns:repeat(3,1fr)}}
+.card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--raise);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.3)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;border-bottom:1px solid var(--line)}
+.card div{padding:14px 16px 16px}
+.card b{display:block;font-size:1rem}
+.card span{font-size:.88rem;color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.note{margin-top:20px;font-size:.88rem;color:var(--ink-3);max-width:46rem}
+.more{margin-top:24px}
+
+/* steps */
+.steps{display:grid;gap:16px;counter-reset:s;list-style:none;padding:0;margin:0}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{padding:26px;border-radius:18px;border:1px solid var(--line);counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#111;font-weight:800;margin-bottom:16px}
+.steps b{display:block;font-size:1.15rem;margin-bottom:6px}
+.steps p{color:var(--ink-2);font-size:.98rem}
+
+/* pricing */
+.plans{display:grid;gap:16px}
+@media (min-width:900px){.plans{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+.plan{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--raise)}
+.plan.pick{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber) inset}
+.plan .badge{align-self:flex-start;margin-bottom:12px;padding:4px 10px;border-radius:999px;background:rgba(242,207,152,.14);color:var(--amber);font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.plan h3{font-size:1.3rem}
+.plan .who{color:var(--ink-2);font-size:.95rem;margin-top:6px}
+.plan .price{margin:18px 0 4px;font-size:2.5rem;font-weight:800;letter-spacing:-.03em}
+.plan .price small{font-size:1rem;font-weight:600;color:var(--ink-3);letter-spacing:0}
+.plan ul{list-style:none;padding:0;margin:16px 0 24px;display:grid;gap:9px;font-size:.96rem;color:var(--ink-2)}
+.plan li{padding-left:24px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.plan .btn{margin-top:auto;width:100%}
+.plan .ex{margin-top:12px;text-align:center;font-size:.88rem;color:var(--ink-3)}
+.allplans{margin-top:22px;padding:18px 22px;border-radius:16px;background:var(--glass);border:1px solid var(--line);color:var(--ink-2);font-size:.98rem}
+.allplans b{color:var(--ink)}
+
+/* founder */
+.founder{display:grid;gap:28px;align-items:start}
+@media (min-width:900px){.founder{grid-template-columns:1.2fr .8fr;gap:56px}}
+.founder blockquote{margin:0;font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.45;font-weight:500;letter-spacing:-.01em}
+.founder blockquote p+p{margin-top:16px}
+.founder .sig{margin-top:22px;color:var(--ink-2);font-size:.98rem}
+.facts{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px;font-size:.96rem}
+.facts div{display:grid;gap:2px}
+.facts dt{font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.facts dd{margin:0}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:8px;color:var(--ink-2);font-size:.95rem}
+.rules li::before{content:"×";color:var(--bad);margin-right:8px;font-weight:700}
+
+/* faq */
+.faq{max-width:46rem;display:grid;gap:10px}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:0 20px;background:var(--raise)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 28px 18px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.4rem;color:var(--ink-3)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 18px;color:var(--ink-2)}
+
+/* last */
+.last{padding:80px 0 96px;text-align:center;border-top:1px solid var(--line);background:radial-gradient(40rem 20rem at 50% 120%,rgba(242,190,120,.12),transparent 70%)}
+.last h2{font-size:clamp(2rem,5vw,3.2rem);max-width:20ch;margin:0 auto}
+.last p{margin:16px auto 28px;color:var(--ink-2);max-width:32rem}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:.9rem;color:var(--ink-3)}
+footer .shell{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+/* phone dock */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.dock .btn{width:100%;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+@media (max-width:759px){.dock.on{display:block}}
 </style>
 </head>
 <body>
-<div class="shell">
-  <header class="top"><a class="mark" href="../">ORELVI</a><p class="k">Sales call</p></header>
-  <main>
-    <h1 id="title">Talk it through on the phone.</h1>
-    <p class="lede">Our AI sales agent answers any time. Tell it your business and it builds your free site while you're on the call, texts you the link, and can take care of everything from there.</p>
-
-    <section class="band" id="line" aria-labelledby="line-h" hidden>
-      <h2 id="line-h">Call us now</h2>
-      <p class="lede">Open 24/7. The agent picks up straight away.</p>
-      <p><a class="btn main" id="dial" href="#">Call</a></p>
-    </section>
-
-    <section aria-labelledby="book-h">
-      <h2 id="book-h">Or we'll call you</h2>
-      <form class="card" id="book" novalidate>
-        <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="row2">
-          <label>Your name<input name="name" autocomplete="name" required></label>
-          <label>Mobile number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="(480) 555-0134"></label>
-        </div>
-        <label><span>Business name <span class="opt">(optional)</span></span><input name="business" autocomplete="organization"></label>
-        <label class="choice"><input type="checkbox" name="consent" required> <span>Call me about a website. I agree that ORELVI's AI phone assistant may call the number above about my website. Not a condition of buying; say &quot;stop calling&quot; on any call to opt out.</span></label>
-        <p class="fine">Callbacks happen between 9am and 8pm Arizona time. Outside those hours we ring at 9am. Calls are transcribed so the studio can follow up.</p>
-        <p class="msg bad" id="err" role="alert" hidden></p>
-        <button class="btn main" type="submit">Book my sales call</button>
-      </form>
-      <div id="done" hidden><p class="msg ok" id="ok"></p></div>
-    </section>
-
-    <section class="band" aria-labelledby="code-h">
-      <h2 id="code-h">Got a code on a call?</h2>
-      <form class="card" id="code" novalidate>
-        <label>Six-digit code<input name="c" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required></label>
-        <p class="msg bad" id="code-err" role="alert" hidden></p>
-        <button class="btn" type="submit">Open my links</button>
-      </form>
-      <div id="links" hidden>
-        <p class="lede" id="links-title"></p>
-        <p style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn main" id="links-site" href="#">See my site</a><a class="btn" id="links-launch" href="#" hidden>Pay for Launch</a><a class="btn" id="links-signature" href="#" hidden>Pay for Signature</a></p>
-      </div>
-    </section>
-  </main>
-  <footer class="foot"><a href="../">Back to ORELVI</a></footer>
-</div>
-<script>
-(function(){
-  var api = "https://kupitpaodqqwjjuhawvv.supabase.co/functions/v1/orelvi-assistant", wording = "Call me about a website. I agree that ORELVI's AI phone assistant may call the number above about my website. Not a condition of buying; say \"stop calling\" on any call to opt out.";
-  var q = new URLSearchParams(location.search);
-  var site = /^[a-z0-9-]{1,80}$/.test(q.get('site') || '') ? q.get('site') : '';
-  var $ = function(s){ return document.querySelector(s); };
-  var f = $('#book');
-  if (q.get('b')) f.business.value = q.get('b').slice(0, 120);
-  if (api) fetch(api + '/phone/info').then(function(r){ return r.json(); }).then(function(j){
-    if (!j || !j.ready || !j.number) return;
-    $('#line').hidden = false; var a = $('#dial'); a.href = 'tel:' + j.number; a.textContent = 'Call ' + j.numberPretty;
-  }).catch(function(){});
-  var err = $('#err');
-  f.addEventListener('submit', function(e){
-    e.preventDefault();
-    var digits = f.phone.value.replace(/\D/g, '');
-    var bad = !f.name.value.trim() ? f.name : !(digits.length === 10 || (digits.length === 11 && digits[0] === '1')) ? f.phone : !f.consent.checked ? f.consent : null;
-    [f.name, f.phone].forEach(function(i){ i.setAttribute('aria-invalid', i === bad ? 'true' : 'false'); });
-    if (bad) { err.hidden = false; err.textContent = bad === f.consent ? 'Tick the box so we are allowed to call you.' : bad === f.phone ? 'That phone number does not look right. We can call US numbers.' : 'Your name is needed.'; bad.focus(); return; }
-    var btn = f.querySelector('button[type=submit]'); btn.disabled = true; err.hidden = true;
-    var d = { name: f.name.value.trim(), phone: f.phone.value, business: f.business.value.trim(), site: site, consent: true, wording: wording, _gotcha: f._gotcha.value };
-    if (!api) { btn.disabled = false; err.hidden = false; err.textContent = 'Booking calls is not switched on yet. Please use the chat instead.'; return; }
-    fetch(api + '/phone/request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
-      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok || !j.ok) throw new Error(j.message || 'That did not go through. Please try again in a minute.'); return j; }); })
-      .then(function(j){ f.hidden = true; $('#done').hidden = false; $('#ok').textContent = j.message; $('#done').scrollIntoView({ behavior: 'smooth', block: 'center' }); })
-      .catch(function(e){ btn.disabled = false; err.hidden = false; err.textContent = e.message; });
-  });
-  var cf = $('#code'), cerr = $('#code-err');
-  cf.addEventListener('submit', function(e){
-    e.preventDefault();
-    var code = cf.c.value.replace(/\D/g, '');
-    if (code.length !== 6) { cerr.hidden = false; cerr.textContent = 'Codes are six digits.'; cf.c.focus(); return; }
-    cerr.hidden = true;
-    fetch(api + '/phone/code?c=' + code).then(function(r){ return r.json(); }).then(function(j){
-      if (!j.ok) throw new Error(j.message);
-      $('#links').hidden = false; $('#links-title').textContent = j.business ? 'Your links for ' + j.business + '.' : 'Your links.';
-      var s = $('#links-site'); if (j.site) s.href = j.site; else s.hidden = true;
-      ['launch', 'signature'].forEach(function(t){ var a = $('#links-' + t); if (j.pay && j.pay[t]) { a.href = j.pay[t]; a.hidden = false; } });
-    }).catch(function(e){ cerr.hidden = false; cerr.textContent = e.message || 'We could not find that code.'; });
-  });
-})();
-</script>
-</body>
-</html>
+<header class="top"><div class="shell"><a class="logo" href="../">ORELVI</a><a class="btn primary" href="../#contact">Start your project</a></div></header>
+<main class="band" style="border:0"><div class="shell"><div class="head">
+<p class="mono">Talk to a person</p>
+<h1 style="font-size:clamp(2rem,5vw,3.2rem);margin-top:10px">Call or text us.</h1>
+<p>Questions about a plan, or want something the plans don&rsquo;t list? Call or text and we&rsquo;ll scope it with you.</p>
+<p style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn primary" href="tel:+14802943605">Call (480) 294-3605</a><a class="btn" href="sms:+14802943605">Send a text</a></p>
+<p style="margin-top:20px">Or email <a href="mailto:hello@getorelvi.com">hello@getorelvi.com</a></p>
+</div></div></main>
+<footer><div class="shell"><span>© 2026 ORELVI · 3037 E Pearl St, Mesa, AZ 85213</span></div></footer>
+</body></html>

@@ -216,7 +216,7 @@ details p{color:var(--ink-2);margin:8px 0 0;max-width:42rem}
   function eye(btn){ btn.addEventListener('click', function(){ var i = btn.parentNode.querySelector('input'); var show = i.type === 'password'; i.type = show ? 'text' : 'password'; btn.textContent = show ? 'Hide' : 'Show'; btn.setAttribute('aria-pressed', show ? 'true' : 'false'); }); }
   /* only a page on this site may be a next stop */
   function next(fallback){ var n = new URLSearchParams(location.search).get('next') || ''; return /^[a-z]+\/?$/.test(n) ? '../' + n.replace(/\/?$/, '/') : fallback; }
-  var PRICES = {"launch":"$299/mo","signature":"$599/mo","custom":"from $1,499/mo"};
+  var PRICES = {"launch":"$799/mo","signature":"$1,499/mo","custom":"from $2,999/mo"};
   if (!get(TOKEN)) { location.replace('../login/?next=account'); return; }
   var q = new URLSearchParams(location.search), fresh = q.get('new');
   if (fresh) history.replaceState(null, '', location.pathname);
