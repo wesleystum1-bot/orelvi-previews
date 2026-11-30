@@ -37,4 +37,4 @@ A neighbour recommends you in a local group. The person still looks you up befor
 
 There is no trick to it. Search engines are trying to send people to the business most likely to solve their problem. Make it obvious that it is you.
 
-If you want the website part done properly without the agency price tag, book a free proof. We build it first, and you only pay if you want to launch it.
+If you want the website part done properly, with hosting and changes looked after for you, start your project on our homepage or call (480) 294-3605. Plans start at $799 a month with no build fee.

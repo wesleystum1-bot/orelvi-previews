@@ -49,4 +49,4 @@ Open the site and read only what is visible before you scroll. Does it say what 
 
 Some of these are five-minute fixes. Others mean the site needs to be rebuilt for phones. If you counted three or more, a new site will almost certainly pay for itself in calls you are currently losing.
 
-We check all of these automatically when we look at a business, and we build the replacement before asking you to pay for it. You can compare your current site and the new one side by side on your own phone, then decide.
+We check for all of these when we look at a business's current site. If you counted a few, start your project on our homepage or call (480) 294-3605, and we will talk through what a new site would fix.

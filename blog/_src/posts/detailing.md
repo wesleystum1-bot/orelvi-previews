@@ -37,6 +37,6 @@ Ceramic coatings, paint protection film and tint are bigger purchases, and custo
 
 A detailer with a dated, slow website is selling against their own product. A clean, dark, fast site with your own photos matches what customers expect from someone who takes care with details.
 
-## See your site first
+## Want a site like this?
 
-We build detailing sites with a design made for automotive work, and we build yours before you pay anything. Book a free proof, check it on your phone, and launch it if you like it. Plans start at $299 a month with hosting and changes included.
+We build detailing sites with a design made for automotive work. Tell us about your business with the short form on our homepage, or call (480) 294-3605. We design the site around your real details and you ask for changes until it is right. Plans start at $799 a month with no build fee, and hosting and changes are included.

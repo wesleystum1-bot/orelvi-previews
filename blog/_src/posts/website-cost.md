@@ -27,7 +27,7 @@ Agencies bring a team, a process and a portfolio, and price accordingly. Expect 
 
 ### 4. A productized studio
 
-A newer option sits in between: a studio that has standardised how it designs and builds, so it can charge a fixed price and deliver fast. That is what we do at ORELVI. Our plans are **Launch at $299 a month**, **Signature at $599 a month** and **Custom from $1,499 a month**, with hosting and changes included, no contract, and the site files yours to keep after 12 paid months. We build your site before you pay anything.
+A newer option sits in between: a studio that has standardised how it designs and builds, so it can charge a fixed price and deliver fast. That is what we do at ORELVI. Our plans are **Launch at $799 a month**, **Signature at $1,499 a month** and **Custom from $2,999 a month**, with no build fee, hosting and changes included, no contract, and the site files yours to keep after 12 paid months.
 
 ## What you are really paying for
 
@@ -64,4 +64,4 @@ If a quote cannot answer the first question with a yes, you are paying for a pro
 
 ## What we would spend, if it were our business
 
-For most local service businesses, a clean one-page site that loads fast on a phone, lists your services, area and hours, and makes calling you a single tap is enough to win the job. You do not need to spend five figures to get that. You do need it to be done properly, because a slow or broken site costs you customers you never hear about.
+For most local service businesses, a clean one-page site that loads fast on a phone, lists your services, area and hours, and makes calling you a single tap is enough to win the job. You do need it to be done properly, because a slow or broken site costs you customers you never hear about.

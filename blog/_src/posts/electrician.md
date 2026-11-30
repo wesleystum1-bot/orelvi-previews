@@ -59,6 +59,6 @@ Describe only the process you really follow.
 
 Name, phone, town and what is going on is enough to call back. Every extra box loses some requests on a phone. And keep the page light: skip autoplaying video and sliders, so it opens quickly on mobile data.
 
-## See yours before you pay
+## Want a site like this?
 
-We build electrician websites like this, and we build yours first. Book a free proof and you will get a link to a finished site for your company that you can check on your own phone. If you want it, plans start at $299 a month with hosting and changes included.
+We build electrician websites like this. Tell us about your business with the short form on our homepage, or call (480) 294-3605. We design the site around your real details and you ask for changes until it is right. Plans start at $799 a month with no build fee, and hosting and changes are included.

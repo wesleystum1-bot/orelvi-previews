@@ -45,4 +45,4 @@ Speed is part of how Google evaluates pages, and it is part of how customers jud
 
 ## How we build for speed
 
-Every ORELVI site is a lightweight static site: no page builder, no plugin stack, photos sized for the screen they are shown on, and checked at six screen widths before you see it. If your current site is slow, book a free proof and compare the two on your own phone.
+Every ORELVI site is a lightweight static site: no page builder, no plugin stack, photos sized for the screen they are shown on, and checked at six screen widths before you see it. If your current site is slow, start your project on our homepage or call (480) 294-3605.

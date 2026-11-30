@@ -54,6 +54,6 @@ Name, phone, town and what is going on. That is enough to call them back. Each e
 
 Someone whose AC just stopped is not going to wait for a slow page. Skip autoplaying video and sliding banners. One quick page with your call button, your area, your services and real photos does more than a big site that loads slowly on mobile data.
 
-## See yours before you pay
+## Want a site like this?
 
-We build HVAC sites like this, and we build yours first. Book a free proof and you will get a link to a finished site for your company that you can check on your own phone. If you want it, plans start at $299 a month with hosting and changes included.
+We build heating and air websites like this. Tell us about your business with the short form on our homepage, or call (480) 294-3605. We design the site around your real details and you ask for changes until it is right. Plans start at $799 a month with no build fee, and hosting and changes are included.

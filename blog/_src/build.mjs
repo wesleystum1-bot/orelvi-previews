@@ -162,7 +162,7 @@ ${FAVICON}
 <header class="mast">
   <div class="shell">
     ${WORDMARK(up)}
-    <nav aria-label="Main"><a class="hide-sm" href="${up}#work">Work</a><a href="${up}blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a><a href="${up}#pricing">Pricing</a><a href="${up}#book">Book a proof</a></nav>
+    <nav aria-label="Main"><a class="hide-sm" href="${up}#work">Work</a><a href="${up}blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a><a href="${up}#pricing">Pricing</a><a href="${up}#contact">Get started</a></nav>
   </div>
 </header>
 <main>
@@ -175,9 +175,9 @@ ${main}
 }
 
 const CTA = (up) => `<aside class="cta">
-  <h2>See your new site before you pay for it.</h2>
-  <p>Book a free proof and we build a real website for your business first. If you like it, plans start at $299 a month with hosting and changes included. If you don’t, you owe nothing.</p>
-  <div class="btns"><a class="btn" href="${up}#book">Book a free proof</a><a class="btn ghost" href="${up}#pricing">See pricing</a></div>
+  <h2>A website that looks as good as your work.</h2>
+  <p>Tell us about your business and we design the site around your trade, with your real details. Plans start at $799 a month with no build fee, and hosting and changes are included.</p>
+  <div class="btns"><a class="btn" href="${up}#contact">Start your project</a><a class="btn ghost" href="${up}#pricing">See pricing</a></div>
 </aside>`;
 
 /* ---------------------------------------------------------------- */
