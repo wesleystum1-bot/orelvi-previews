@@ -410,7 +410,7 @@ body.ty-lock{overflow:hidden}
         <a href="mailto:hello@getorelvi.com">hello@getorelvi.com</a>
       </div>
     </div>
-    <form class="start" id="start" novalidate data-endpoint="https://kupitpaodqqwjjuhawvv.supabase.co/functions/v1/orelvi-assistant/book" data-notify="https://formsubmit.co/ajax/hello@getorelvi.com">
+    <form class="start" id="start" novalidate data-endpoint="https://kupitpaodqqwjjuhawvv.supabase.co/functions/v1/orelvi-assistant/book">
       <div class="fields">
         <label>Your name<input name="name" required autocomplete="name"></label>
         <label>Business name<input name="business" required autocomplete="organization"></label>
@@ -460,7 +460,7 @@ body.ty-lock{overflow:hidden}
 <script>
 (function(){
   var f = document.getElementById('start'), err = document.getElementById('s-err'), ok = document.getElementById('s-ok'), go = document.getElementById('s-go');
-  var endpoint = f.getAttribute('data-endpoint'), notify = f.getAttribute('data-notify'), rowErr = null;
+  var endpoint = f.getAttribute('data-endpoint');
   f.addEventListener('submit', function(e){
     e.preventDefault();
     if (f._gotcha.value) return;
@@ -472,16 +472,9 @@ body.ty-lock{overflow:hidden}
     });
     if (bad) { err.hidden = false; err.textContent = 'A few details are missing.'; bad.focus(); return; }
     err.hidden = true; go.disabled = true; go.textContent = 'Sending…';
-    /* two copies: an email to the inbox (instant alert, filed under the ORELVI Enquiries label) and a row in the ORELVI database */
-    var mail = fetch(notify, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({
-        _subject: 'ORELVI enquiry: ' + d.business, _template: 'table', _captcha: 'false',
-        Name: d.name, Business: d.business, Trade: d.trade, Town: d.town, email: d.email, Phone: d.phone || '-', 'Current website': d.current_site || '-', Message: d.notes || '-' }) })
-      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok || String(j.success) !== 'true') throw new Error('mail'); }); });
-    var row = fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
-      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok || !j.ok) throw new Error(j.message || 'HTTP ' + r.status); }); });
-    /* either copy landing is enough to tell the visitor it went through */
-    Promise.all([mail.then(function(){ return 1; }, function(){ return 0; }), row.then(function(){ return 1; }, function(x){ rowErr = x; return 0; })])
-      .then(function(got){ if (!got[0] && !got[1]) throw rowErr || new Error('HTTP 0'); })
+    /* one copy: a row in the ORELVI database. Duet watches it and sends the alert. */
+    fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok || !j.ok) throw new Error(j.message || 'HTTP ' + r.status); }); })
       .then(function(){ go.disabled = false; go.textContent = 'Update my details'; showThanks(d); })
       .catch(function(x){
         go.disabled = false; go.textContent = 'Send';
