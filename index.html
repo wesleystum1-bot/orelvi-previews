@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ORELVI · Websites for local service businesses</title>
-<meta name="description" content="ORELVI designs websites for local service businesses, with hosting, changes and upkeep in one monthly price. Plans from $799 a month. No build fee, no contract. Mesa, Arizona.">
+<title>ORELVI · Websites and automations for local service businesses</title>
+<meta name="description" content="ORELVI builds websites and automations for local service businesses: instant lead alerts, review requests, quote estimators and an AI chat assistant, with hosting, changes and upkeep in one monthly price. Plans from $799 a month. No build fee, no contract. Mesa, Arizona.">
 <link rel="canonical" href="https://getorelvi.com/">
 <meta property="og:url" content="https://getorelvi.com/">
-<meta property="og:title" content="ORELVI · Websites for local service businesses">
-<meta property="og:description" content="Websites designed for your trade, with hosting and every change included. Plans from $799 a month.">
+<meta property="og:title" content="ORELVI · Websites and automations for local service businesses">
+<meta property="og:description" content="Websites and automations for your trade: lead alerts, review requests, quote estimators and an AI assistant. Plans from $799 a month.">
 <meta property="og:image" content="https://getorelvi.com/work/architectural-contractor/shot-desktop.jpg">
 <meta name="theme-color" content="#060607">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none'%3E%3Cg transform='skewY(-24)'%3E%3Crect x='16' y='22' width='22' height='24' rx='3.5' fill='%23222' stroke='%23f4f2ee' stroke-width='3'/%3E%3Crect x='6' y='25' width='15' height='18' rx='3' fill='%23222' stroke='%23f4f2ee' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E">
@@ -96,6 +96,24 @@ p{margin:0}
 .head p{margin-top:14px;color:var(--ink-2);font-size:1.08rem}
 
 /* outcomes */
+.autos{display:grid;gap:40px}
+@media (min-width:980px){.autos{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start}.inbox{position:sticky;top:96px}}
+.autolist{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+@media (min-width:640px){.autolist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.autolist li{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--raise)}
+.autolist b{display:block;font-size:1.08rem;margin:8px 0 6px}
+.autolist p{color:var(--ink-2);font-size:.95rem}
+.autolist .pl{font:500 .68rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.autonote{margin-top:16px;color:var(--ink-3);font-size:.92rem}
+.inbox{padding:18px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,var(--raise),var(--paper))}
+.ib-h,.ib-f{display:flex;justify-content:space-between;font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.ib-h{margin-bottom:12px}.ib-f{margin-top:12px}
+.msg{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--glass);margin-top:10px}
+.msg .who{display:block;font-size:.78rem;color:var(--ink-3)}
+.msg b{display:block;font-size:1rem;margin:4px 0 2px}
+.msg .meta{display:block;font-size:.85rem;color:var(--ink-2)}
+.msg.hot{border-color:color-mix(in srgb,var(--amber) 55%,transparent)}
+.msg.hot .who{color:var(--amber)}
 .outcomes{display:grid;gap:16px}
 @media (min-width:760px){.outcomes{grid-template-columns:repeat(3,1fr)}}
 .outcome{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--raise)}
@@ -220,6 +238,7 @@ body.ty-lock{overflow:hidden}
   <div class="shell">
     <a class="logo" href="./" aria-label="ORELVI home">ORELVI</a>
     <nav aria-label="Main">
+      <a href="#automations">Automations</a>
       <a href="#work">Examples</a>
       <a href="#pricing">Pricing</a>
       <a class="ig" href="https://www.instagram.com/orelvi.studio/" target="_blank" rel="noopener" aria-label="ORELVI on Instagram" title="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -234,15 +253,15 @@ body.ty-lock{overflow:hidden}
 <section class="hero">
   <div class="shell">
     <div>
-      <p class="eyebrow mono"><i aria-hidden="true"></i>Websites for service businesses · Mesa, AZ</p>
-      <h1>A website that looks as good as your work.</h1>
-      <p class="lede">We design sites for local service businesses, built around your trade and your customers. Hosting, changes and upkeep are in one monthly price, so you never chase a web person again.</p>
+      <p class="eyebrow mono"><i aria-hidden="true"></i>Websites + automations for service businesses · Mesa, AZ</p>
+      <h1>A website that works while you do.</h1>
+      <p class="lede">We build your website and the automations behind it. Every enquiry hits your inbox the moment it&rsquo;s sent, happy customers get asked for a review, and an AI assistant answers questions day and night. Hosting, changes and upkeep come in one monthly price.</p>
       <div class="acts">
         <a class="btn primary" href="#contact">Start your project</a>
         <a class="call" href="tel:+14802943605">or call (480) 294-3605</a>
       </div>
       <ul class="assure">
-        <li>No build fee</li><li>No contract</li><li>Hosting &amp; changes included</li>
+        <li>Automations built in</li><li>No build fee</li><li>No contract</li>
       </ul>
     </div>
 
@@ -253,6 +272,37 @@ body.ty-lock{overflow:hidden}
       </div>
       <div class="phone"><img src="work/architectural-contractor/shot-phone.webp" width="390" height="844" alt=""></div>
       <span class="tag">Sample design</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="automations">
+  <div class="shell autos">
+    <div>
+      <div class="head">
+        <p class="mono">Automations</p>
+        <h2>Your website, doing the busywork for you.</h2>
+        <p>A good site gets you enquiries. Automations make sure none of them slip, and that every happy customer helps bring in the next one. We set them up, run them and keep them working, so there&rsquo;s nothing for you to learn or log into.</p>
+      </div>
+      <ul class="autolist">
+        <li><span class="pl">Signature +</span><b>Instant lead alerts</b><p>Every enquiry lands in your inbox the moment it&rsquo;s sent, laid out so you can reply in one tap.</p></li>
+        <li><span class="pl">Signature +</span><b>Review requests</b><p>After a job, your customer gets one short email from your business with a link to leave a Google review.</p></li>
+        <li><span class="pl">Custom</span><b>AI chat assistant</b><p>Programmed with your services and prices. It answers visitors at 2&nbsp;AM and passes every lead to you.</p></li>
+        <li><span class="pl">Custom</span><b>Quote estimator</b><p>Visitors answer a few questions and see a price range you set, so the leads you get already know your prices.</p></li>
+        <li><span class="pl">Custom</span><b>Enquiry summaries</b><p>Who, what they need, how urgent, how to reach them. Urgent jobs are flagged at the top.</p></li>
+        <li><span class="pl">Custom</span><b>Quiet-lead reminders</b><p>If an enquiry goes two days without a reply, you get a nudge with a reply already drafted.</p></li>
+        <li><span class="pl">Custom</span><b>Quotes &amp; invoices</b><p>Send quotes and invoices your customers can pay by card, marked paid automatically.</p></li>
+        <li><span class="pl">Custom</span><b>Monthly report</b><p>One email a month with your visits, enquiries, chats and reviews asked for.</p></li>
+      </ul>
+      <p class="autonote">We don&rsquo;t answer your phone or book into your calendar. Your customers still talk to you.</p>
+    </div>
+    <div class="inbox" aria-hidden="true">
+      <p class="ib-h"><span>Your inbox</span><span>now</span></p>
+      <div class="msg hot"><span class="who">New enquiry · Drip irrigation repair</span><b>Dana R. · leak by the patio, today</b><span class="meta">480-555-0199 · estimate shown $95&ndash;$280</span></div>
+      <div class="msg"><span class="who">Review request sent</span><b>Pat L. · yard cleanup finished</b><span class="meta">Asked once, with your Google review link</span></div>
+      <div class="msg"><span class="who">AI assistant · 2:14 AM</span><b>&ldquo;Do you service Gilbert?&rdquo; answered</b><span class="meta">Lead passed to you with their number</span></div>
+      <div class="msg"><span class="who">No reply yet · 2 days</span><b>Sam K. · front yard refresh</b><span class="meta">A reply is drafted for you to send</span></div>
+      <p class="ib-f">Sample inbox · made-up customers</p>
     </div>
   </div>
 </section>
@@ -328,7 +378,7 @@ body.ty-lock{overflow:hidden}
       <div class="plan pick">
         <span class="badge">Recommended</span>
         <h3>Signature</h3>
-        <p class="who">For standing out with your own photos.</p>
+        <p class="who">Your own photos, plus lead alerts and review requests.</p>
         <p class="price">$1,499<small>/month</small></p>
         <ul>
           <li>Three designs to choose from</li>
@@ -342,7 +392,7 @@ body.ty-lock{overflow:hidden}
       </div>
       <div class="plan">
         <h3>Custom</h3>
-        <p class="who">A flagship site plus automations, scoped with you.</p>
+        <p class="who">A flagship site with an AI assistant and the automations you pick.</p>
         <p class="price"><small>from </small>$2,999<small>/month</small></p>
         <ul>
           <li>A site designed from scratch around you</li>
