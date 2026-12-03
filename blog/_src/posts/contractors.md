@@ -50,4 +50,4 @@ A short form (name, phone, what you need, town) sent straight to your email or p
 
 Most of your customers will see your site on a phone, often outdoors, often on mobile data. Load it that way yourself. If it is slow, cramped or hard to call from, fix that before you worry about anything else.
 
-We build sites like this for trades every week, and we build yours before you pay for it. Book a free proof and you will get a link to your new site to open on your own phone.
+We build sites like this for trades. Tell us about your business with the short form on our homepage, or call (480) 294-3605. We design the site around your real details and you ask for changes until it is right. Plans start at $799 a month with no build fee, and hosting and changes are included.
