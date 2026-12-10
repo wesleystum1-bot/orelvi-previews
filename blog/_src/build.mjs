@@ -100,6 +100,7 @@ header.mast .shell{display:flex;align-items:center;justify-content:space-between
 .mast nav{display:flex;gap:18px;align-items:center}
 .mast nav a{color:var(--ink-2);font:600 14px/1 var(--display);text-decoration:none;padding:10px 0}
 .mast nav a:hover,.mast nav a[aria-current]{color:var(--ink)}
+.mast nav a.ig{display:inline-flex;align-items:center;padding:10px 2px}
 main{padding-block:clamp(28px,5vw,64px) clamp(56px,8vw,96px)}
 .eyebrow{color:var(--stamp);margin:0 0 16px}
 h1{margin:0;font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.035em;font-weight:850;text-wrap:balance}
@@ -162,7 +163,7 @@ ${FAVICON}
 <header class="mast">
   <div class="shell">
     ${WORDMARK(up)}
-    <nav aria-label="Main"><a class="hide-sm" href="${up}#work">Work</a><a href="${up}blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a><a href="${up}#pricing">Pricing</a><a href="${up}#contact">Get started</a></nav>
+    <nav aria-label="Main"><a class="hide-sm" href="${up}#work">Work</a><a href="${up}blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a><a href="${up}#pricing">Pricing</a><a class="ig" href="https://www.instagram.com/orelvi.studio/" target="_blank" rel="noopener" aria-label="ORELVI on Instagram" title="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="${up}#contact">Get started</a></nav>
   </div>
 </header>
 <main>
