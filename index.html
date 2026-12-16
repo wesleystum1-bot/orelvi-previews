@@ -529,7 +529,13 @@ body.ty-lock{overflow:hidden}
       .then(function(){ go.disabled = false; go.textContent = 'Update my details'; showThanks(d); })
       .catch(function(x){
         go.disabled = false; go.textContent = 'Send';
-        err.hidden = false; err.textContent = (x && x.message && !/^HTTP/.test(x.message) ? x.message + ' ' : '') + 'If it keeps failing, call or text (480) 294-3605.';
+        /* the database can be unreachable; never lose an enquiry: hand it to the visitor's mail app */
+        var body = ['Name: ' + d.name, 'Business: ' + d.business, 'What you do: ' + d.trade, 'Town: ' + d.town, 'Email: ' + d.email, 'Phone: ' + d.phone, 'Website: ' + (d.current_site || '-'), '', d.notes].join('\n');
+        var mail = 'mailto:hello@getorelvi.com?subject=' + encodeURIComponent('ORELVI enquiry: ' + d.business) + '&body=' + encodeURIComponent(body);
+        err.hidden = false; err.textContent = 'Our form is having trouble. ';
+        var a = document.createElement('a'); a.href = mail; a.textContent = 'Send these details by email instead'; err.appendChild(a);
+        err.appendChild(document.createTextNode(', or call or text (480) 294-3605.'));
+        location.href = mail;
       });
   });
   var ty = document.getElementById('thanks'), tyH = document.getElementById('ty-h');
