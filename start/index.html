@@ -83,7 +83,7 @@ details p{color:var(--ink-2);margin:8px 0 0;max-width:42rem}
   <main>
     <a class="back" id="back" href="../" hidden>← Back to your preview</a>
     <h1 id="title">Pick your plan.</h1>
-    <p class="lede" id="lede">Choose a plan and leave your details. We confirm everything with you, then send a secure card link.</p>
+    <p class="lede" id="lede">Choose a plan and pay securely by card through Stripe. We call or text you within one business day to start.</p>
     <p class="fine">One monthly price covers the build, hosting, changes by chat and keeping your details current. No build fee. Cancel anytime.</p>
     <section class="tiers" aria-label="Plans">
     <article class="tier" data-tier="launch">
@@ -92,7 +92,7 @@ details p{color:var(--ink-2);margin:8px 0 0;max-width:42rem}
       <p class="for">For a business that needs to be found and called.</p>
       <ul><li><b>One finished design</b>: picked to fit your trade</li><li><b>Your real details</b>: services, hours, area and contact, checked against what you publish</li><li><b>Clean and fast</b>: on every phone and screen</li><li><b>One round of changes</b>: included before launch</li><li><b>Live on your domain</b>: with a contact form or call button</li></ul>
       <div class="go">
-        <button class="btn main" type="button" data-yes="launch">Start Launch</button>
+        <a class="btn main" data-pay href="https://buy.stripe.com/aFa6oA1863Ye4MyfPU83C08" rel="noopener">Start Launch</a>
         <a class="btn main" data-book href="../#contact" hidden>Start your project</a>
       </div>
     </article>
@@ -102,7 +102,7 @@ details p{color:var(--ink-2);margin:8px 0 0;max-width:42rem}
       <p class="for">For a business that wants to choose its look.</p>
       <ul><li><b>Three finished designs</b>: in three different styles. You choose.</li><li><b>Your own photographs</b>: placed through the page, with colour and typeface options</li><li><b>3D touches</b>: photos that move as visitors scroll, and a living effect over your opening photo</li><li><b>Three rounds of changes</b>: included before launch</li><li><b>Instant lead alerts</b>: every enquiry in your inbox the moment it is sent</li><li><b>Review requests</b>: after each job, your customer is asked for a Google review</li></ul>
       <div class="go">
-        <button class="btn main" type="button" data-yes="signature">Start Signature</button>
+        <a class="btn main" data-pay href="https://buy.stripe.com/eVqcMYeYWeCS92O5bg83C09" rel="noopener">Start Signature</a>
         <a class="btn main" data-book href="../#contact" hidden>Start your project</a>
       </div>
     </article>
@@ -168,7 +168,7 @@ details p{color:var(--ink-2);margin:8px 0 0;max-width:42rem}
   if (site) {
     $('#back').hidden = false; $('#back').href = '../' + site + '/';
     $('#title').textContent = biz ? 'Your ' + biz + ' site is ready to go live.' : 'Your site is ready to go live.';
-    $('#lede').textContent = 'Choose a plan and leave your details. We confirm everything with you, then send a secure card link.';
+    $('#lede').textContent = 'Choose a plan and pay securely by card through Stripe. We call or text you within one business day to start.';
   }
   document.querySelectorAll('.tier').forEach(function(card){
     var id = card.getAttribute('data-tier');
