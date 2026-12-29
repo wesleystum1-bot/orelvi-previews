@@ -158,6 +158,7 @@ function page({ up, title, description, canonical, ogType, jsonLd, current, main
 ${FAVICON}
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <style>${CSS.replace(/__UP__/g, up)}</style>
+<script defer src="/track.js"></script>
 </head>
 <body>
 <header class="mast">
